@@ -1,0 +1,1213 @@
+{
+  "catalog_name": "GENTS unified demo product catalogue",
+  "catalog_type": "merged_curated_catalogue_and_shopify_collection_snapshot",
+  "store": "GENTS (GBS)",
+  "currency": "USD",
+  "generated_on": "2026-12-23",
+  "product_count": 23,
+  "source_files": [
+    "products(2).json",
+    "html_gift_set(1).md"
+  ],
+  "source_collections": [
+    {
+      "name": "Gift Set Collection",
+      "url": "https://gentsbarbershopspa.myshopify.com/collections/gift-set-collection",
+      "data_source": "Supplied Shopify collection HTML snapshot"
+    },
+    {
+      "name": "Curated Razor and Shaving Products",
+      "url": null,
+      "data_source": "Supplied curated products JSON"
+    }
+  ],
+  "availability_note": "DEMO CATALOGUE ONLY — this is not a live Shopify inventory feed. Prices reflect the supplied snapshots and may change. Product availability, current options and checkout must be confirmed on the official Shopify product page.",
+  "data_quality_note": "Two products present in both source files were merged by Shopify product URL. Collection-only records contain listing titles, prices, images and links; their full descriptions and product contents were not present in the supplied collection HTML.",
+  "category_definitions": {
+    "safety_razor": "A standalone safety razor product.",
+    "straight_razor": "A standalone straight razor product.",
+    "shavette": "A standalone shavette product.",
+    "shaving_kit": "A set or gift bundle for wet shaving; use contains_razor to determine whether a razor is included.",
+    "beard_kit": "A beard care or beard grooming kit.",
+    "shaving_accessory": "A shaving accessory such as a mug or bowl.",
+    "travel_accessory": "A travel or toiletry accessory.",
+    "travel_shaving_kit": "A travel-oriented shaving product bundle."
+  },
+  "products": [
+    {
+      "id": "gents-razor-butterfly-de",
+      "name": "Razor Double Edge Butterfly Stainless Steel Handle + 10 Refill DE Blades",
+      "category": "safety_razor",
+      "price_usd": 12.0,
+      "description": "Double-edge butterfly safety razor supplied with 10 refill DE blades.",
+      "includes": [
+        "Double-edge butterfly razor",
+        "10 refill DE blades"
+      ],
+      "variants": [],
+      "tags": [
+        "razor",
+        "safety razor",
+        "double edge",
+        "DE",
+        "butterfly",
+        "budget",
+        "beginner"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Chrome_butterfly_razor_and_navy-orange_cartons-1.png?v=1792946847&width=1200",
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/butterfly-double-edge-safety-razor",
+      "special_note": "Demo catalogue price verified on 2026-12-22. Availability is not live-synced.",
+      "handle": "butterfly-double-edge-safety-razor",
+      "product_type": "safety_razor",
+      "contains_razor": true,
+      "is_standalone_razor": true,
+      "razor_type": "safety_razor",
+      "regular_price_usd": 12.0,
+      "on_sale": false,
+      "currency": "USD",
+      "gallery_images": [],
+      "source_collections": [],
+      "collections": [],
+      "source_type": "curated_product_record_supplied_by_user",
+      "description_quality": "curated_description",
+      "availability": "not_live_synced",
+      "search_terms": [
+        "razor",
+        "safety razor",
+        "double edge",
+        "de",
+        "butterfly",
+        "budget",
+        "beginner",
+        "razor double edge butterfly stainless steel handle + 10 refill de blades"
+      ],
+      "source_notes": [
+        "Demo catalogue price verified on 2026-12-22. Availability is not live-synced."
+      ]
+    },
+    {
+      "id": "gents-dovo-shavette-olivewood-201071",
+      "name": "DOVO SHAVETTE Straight Razor Olive Wood #201071",
+      "category": "shavette",
+      "price_usd": 75.0,
+      "description": "DOVO shavette with interchangeable blades and a refined olivewood handle. The product page describes its use in barbershops, where blades can be changed between customers.",
+      "includes": [
+        "Olivewood-handle DOVO shavette"
+      ],
+      "variants": [],
+      "tags": [
+        "razor",
+        "DOVO",
+        "shavette",
+        "straight razor style",
+        "interchangeable blade",
+        "olive wood",
+        "professional barber"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Open_olivewood_shavette_on_warm_white-1.png?v=1792947118&width=1200",
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/dovo-shavette-straight-razor-olive-wood-201071",
+      "special_note": "DOVO razors are final sale / non-returnable under the stated GENTS policy. Demo catalogue price verified on 2026-12-22.",
+      "handle": "dovo-shavette-straight-razor-olive-wood-201071",
+      "product_type": "shavette",
+      "contains_razor": true,
+      "is_standalone_razor": true,
+      "razor_type": "shavette",
+      "regular_price_usd": 75.0,
+      "on_sale": false,
+      "currency": "USD",
+      "gallery_images": [],
+      "source_collections": [],
+      "collections": [],
+      "source_type": "curated_product_record_supplied_by_user",
+      "description_quality": "curated_description",
+      "availability": "not_live_synced",
+      "search_terms": [
+        "razor",
+        "dovo",
+        "shavette",
+        "straight razor style",
+        "interchangeable blade",
+        "olive wood",
+        "professional barber",
+        "dovo shavette straight razor olive wood #201071"
+      ],
+      "source_notes": [
+        "DOVO razors are final sale / non-returnable under the stated GENTS policy. Demo catalogue price verified on 2026-12-22."
+      ]
+    },
+    {
+      "id": "gents-razor-premium-wooden-straight",
+      "name": "Razor Premium Wooden Handle Straight Razor with Leather Case",
+      "category": "straight_razor",
+      "price_usd": 24.0,
+      "description": "Folding single-edge straight razor with a stainless-steel blade, wooden handle and protective leather case.",
+      "includes": [
+        "Folding straight razor",
+        "Leather protective case"
+      ],
+      "variants": [
+        "Black",
+        "Brown"
+      ],
+      "tags": [
+        "razor",
+        "straight razor",
+        "wooden handle",
+        "folding razor",
+        "leather case",
+        "black",
+        "brown",
+        "budget"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Twin_straight_razors_with_leather_sleeves.png?v=1792947832&width=1200",
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/gents-premium-wooden-handle-straight-razor-stainless-steel-blade-single-edge-folding-design-with-leather-case-brown-or-black",
+      "special_note": "Demo catalogue price verified on 2026-12-22. Availability is not live-synced.",
+      "handle": "gents-premium-wooden-handle-straight-razor-stainless-steel-blade-single-edge-folding-design-with-leather-case-brown-or-black",
+      "product_type": "straight_razor",
+      "contains_razor": true,
+      "is_standalone_razor": true,
+      "razor_type": "straight_razor",
+      "regular_price_usd": 24.0,
+      "on_sale": false,
+      "currency": "USD",
+      "gallery_images": [],
+      "source_collections": [],
+      "collections": [],
+      "source_type": "curated_product_record_supplied_by_user",
+      "description_quality": "curated_description",
+      "availability": "not_live_synced",
+      "search_terms": [
+        "razor",
+        "straight razor",
+        "wooden handle",
+        "folding razor",
+        "leather case",
+        "black",
+        "brown",
+        "budget",
+        "razor premium wooden handle straight razor with leather case"
+      ],
+      "source_notes": [
+        "Demo catalogue price verified on 2026-12-22. Availability is not live-synced."
+      ]
+    },
+    {
+      "id": "gents-dovo-straight-razor-black-100581",
+      "name": "DOVO Straight Razor, Black Handle (#100581)",
+      "category": "straight_razor",
+      "price_usd": 148.0,
+      "description": "DOVO black-handle straight razor. Refer to the official product page for the exact blade-size specification and current product details.",
+      "includes": [
+        "DOVO 6/8-inch straight razor"
+      ],
+      "variants": [],
+      "tags": [
+        "razor",
+        "DOVO",
+        "straight razor",
+        "black handle",
+        "ebony",
+        "premium"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/DOVO_straight_razor_closeup_packshot-3.png?v=1792946926&width=1200",
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/dovo-straight-razor-5-8-black-100581",
+      "special_note": "DOVO straight razors are final sale / non-returnable under the supplied GENTS policy. The official product URL slug identifies item 100581; confirm blade-size details on the product page before stating them.",
+      "handle": "dovo-straight-razor-5-8-black-100581",
+      "product_type": "straight_razor",
+      "contains_razor": true,
+      "is_standalone_razor": true,
+      "razor_type": "straight_razor",
+      "regular_price_usd": 148.0,
+      "on_sale": false,
+      "currency": "USD",
+      "gallery_images": [],
+      "source_collections": [],
+      "collections": [],
+      "source_type": "curated_product_record_supplied_by_user",
+      "description_quality": "curated_description",
+      "availability": "not_live_synced",
+      "search_terms": [
+        "razor",
+        "dovo",
+        "straight razor",
+        "black handle",
+        "ebony",
+        "premium",
+        "dovo straight razor, black handle (#100581)"
+      ],
+      "source_notes": [
+        "DOVO straight razors are final sale / non-returnable under the supplied GENTS policy. The official product URL slug identifies item 100581; confirm blade-size details on the product page before stating them."
+      ]
+    },
+    {
+      "id": "gents-beard-growth-kit",
+      "handle": "beard-growth-kit",
+      "name": "Gift Set Complete Beard Growth Kit for Men – Beard Oil, Balm, Serum, Derma Roller, Boar Brush, Comb & Travel Bag Promotes Thicker Fuller Beard",
+      "category": "beard_kit",
+      "product_type": "beard_kit",
+      "price_usd": 30.0,
+      "regular_price_usd": 36.0,
+      "on_sale": true,
+      "currency": "USD",
+      "description": "Gift Set Complete Beard Growth Kit for Men – Beard Oil, Balm, Serum, Derma Roller, Boar Brush, Comb & Travel Bag Promotes Thicker Fuller Beard",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": false,
+      "is_standalone_razor": false,
+      "razor_type": null,
+      "tags": [
+        "gift set",
+        "beard care",
+        "beard oil",
+        "beard balm",
+        "beard serum"
+      ],
+      "search_terms": [
+        "beard growth kit",
+        "beard grooming kit",
+        "beard care gift",
+        "gift set complete beard growth kit for men – beard oil, balm, serum, derma roller, boar brush, comb & travel bag promotes thicker fuller beard"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Complete_Beard_Grooming_Kit_Packshot-1_ec5dced8-91e1-46c9-b8cc-b0d6b54761ee.png?v=1794938015&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Original_silver_grooming_scissors_packshot-7_63e8d049-10ba-40a2-add5-46b8139a9f4a.png?v=1794938018&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/beard-growth-kit",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [
+        "Save 17%"
+      ],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-gents-complete-beard-grooming-growth-kit-beard-oil-beard-growth-serum-beard-balm-boar-bristle-brush-wood-beard-combs-folding-comb-mustache-comb-scissors-and-mesh-travel-bag",
+      "handle": "gents-complete-beard-grooming-growth-kit-beard-oil-beard-growth-serum-beard-balm-boar-bristle-brush-wood-beard-combs-folding-comb-mustache-comb-scissors-and-mesh-travel-bag",
+      "name": "Gift Set Complete Beard Grooming & Growth Kit Beard Oil, Beard Growth Serum, Beard Balm, Boar Bristle Brush, Wood Beard Combs, Folding Comb, Mustache Comb Scissors and Mesh Travel Bag",
+      "category": "beard_kit",
+      "product_type": "beard_kit",
+      "price_usd": 36.0,
+      "regular_price_usd": 36.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "Gift Set Complete Beard Grooming & Growth Kit Beard Oil, Beard Growth Serum, Beard Balm, Boar Bristle Brush, Wood Beard Combs, Folding Comb, Mustache Comb Scissors and Mesh Travel Bag",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": false,
+      "is_standalone_razor": false,
+      "razor_type": null,
+      "tags": [
+        "gift set",
+        "beard care",
+        "beard oil",
+        "beard serum",
+        "beard balm"
+      ],
+      "search_terms": [
+        "complete beard grooming kit",
+        "beard growth kit",
+        "beard comb set",
+        "gift set complete beard grooming & growth kit beard oil, beard growth serum, beard balm, boar bristle brush, wood beard combs, folding comb, mustache comb scissors and mesh travel bag"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Ten-piece_beard_grooming_kit-2.png?v=1794938803&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Beard_grooming_collection_on_black_marble-1.png?v=1794938806&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/gents-complete-beard-grooming-growth-kit-beard-oil-beard-growth-serum-beard-balm-boar-bristle-brush-wood-beard-combs-folding-comb-mustache-comb-scissors-and-mesh-travel-bag",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-gents-beard-care-kit-for-men-with-faux-leather-travel-bag-beard-oil-balm-boar-bristle-brush-wooden-comb-grooming-scissors-complete-beard-grooming-set-beard-kit-with-travel-bag-9-pieces",
+      "handle": "gents-beard-care-kit-for-men-with-faux-leather-travel-bag-beard-oil-balm-boar-bristle-brush-wooden-comb-grooming-scissors-complete-beard-grooming-set-beard-kit-with-travel-bag-9-pieces",
+      "name": "GENTS Beard Care Kit for Men with Faux Leather Travel Bag – Beard Oil, Balm, Boar Bristle Brush, Wooden Comb, Grooming Scissors Complete Beard Grooming Set (Beard Kit with Travel Bag 9 Pieces)",
+      "category": "beard_kit",
+      "product_type": "beard_kit",
+      "price_usd": 48.0,
+      "regular_price_usd": 48.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "GENTS Beard Care Kit for Men with Faux Leather Travel Bag – Beard Oil, Balm, Boar Bristle Brush, Wooden Comb, Grooming Scissors Complete Beard Grooming Set (Beard Kit with Travel Bag 9 Pieces)",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": false,
+      "is_standalone_razor": false,
+      "razor_type": null,
+      "tags": [
+        "gift set",
+        "beard care",
+        "beard oil",
+        "beard balm",
+        "travel bag"
+      ],
+      "search_terms": [
+        "beard care kit",
+        "beard grooming kit with bag",
+        "beard gift set",
+        "gents beard care kit for men with faux leather travel bag – beard oil, balm, boar bristle brush, wooden comb, grooming scissors complete beard grooming set (beard kit with travel bag 9 pieces)"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/GENTS_branding_across_labels_wood_and_leather-16.png?v=1792947699&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Luxury_beard_grooming_kit_on_black_marble-2.png?v=1792947709&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/gents-beard-care-kit-for-men-with-faux-leather-travel-bag-beard-oil-balm-boar-bristle-brush-wooden-comb-grooming-scissors-complete-beard-grooming-set-beard-kit-with-travel-bag-9-pieces",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-classic-knob-shaving-mug-ceramic-with-soap",
+      "handle": "classic-knob-shaving-mug-ceramic-with-soap",
+      "name": "Gift Set Heavy Duty Ceramic Shaving Bowl Mug with Natural Shave Soap – for use with up to 3” Shaving Soaps and Lathering Shave Cream Cup Pommel Handle (Black OR White)",
+      "category": "shaving_accessory",
+      "product_type": "shaving_mug_set",
+      "price_usd": 30.0,
+      "regular_price_usd": 30.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "Gift Set Heavy Duty Ceramic Shaving Bowl Mug with Natural Shave Soap – for use with up to 3” Shaving Soaps and Lathering Shave Cream Cup Pommel Handle (Black OR White)",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": 2,
+      "contains_razor": false,
+      "is_standalone_razor": false,
+      "razor_type": null,
+      "tags": [
+        "ceramic shaving mug",
+        "shaving soap",
+        "black",
+        "white"
+      ],
+      "search_terms": [
+        "ceramic shaving bowl",
+        "shaving mug",
+        "shaving soap mug",
+        "gift set heavy duty ceramic shaving bowl mug with natural shave soap – for use with up to 3” shaving soaps and lathering shave cream cup pommel handle (black or white)"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/classic-knob-shaving-mug-ceramic-with-soap_01.png?v=1794923099&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/GBS_Ceramic_Shaving_Set_in_Barbershop.png?v=1792948699&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/classic-knob-shaving-mug-ceramic-with-soap",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-wet-shaving-set",
+      "handle": "wet-shaving-set",
+      "name": "Gift Set Men's Shaving Kit 3 pc Stainless Steel Bowl Shaving Soap and Synthetic Shaving Brush",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 24.0,
+      "regular_price_usd": 24.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "Gift Set Men's Shaving Kit 3 pc Stainless Steel Bowl Shaving Soap and Synthetic Shaving Brush",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": false,
+      "is_standalone_razor": false,
+      "razor_type": null,
+      "tags": [
+        "gift set",
+        "shaving bowl",
+        "shaving soap",
+        "synthetic brush"
+      ],
+      "search_terms": [
+        "three piece shaving set",
+        "stainless steel bowl set",
+        "shaving brush and soap set",
+        "gift set men's shaving kit 3 pc stainless steel bowl shaving soap and synthetic shaving brush"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/presentation_1_4_copy.png?v=1792948870&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Chrome_Brush_Making_Rich_Shaving_Lather.png?v=1792948863&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/wet-shaving-set",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-5-piece-shaving-kit",
+      "handle": "5-piece-shaving-kit",
+      "name": "Gift Set Shaving kit for Men with Safety Razor, Sandalwood Shaving Cream, Men’s aftershave, Pre-Shave Oil Shaving Brush",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 30.0,
+      "regular_price_usd": 36.0,
+      "on_sale": true,
+      "currency": "USD",
+      "description": "Gift Set Shaving kit for Men with Safety Razor, Sandalwood Shaving Cream, Men’s aftershave, Pre-Shave Oil Shaving Brush",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "safety_razor",
+      "tags": [
+        "gift set",
+        "safety razor",
+        "sandalwood",
+        "pre shave oil"
+      ],
+      "search_terms": [
+        "five piece shaving kit",
+        "safety razor kit",
+        "sandalwood shaving kit",
+        "gift set shaving kit for men with safety razor, sandalwood shaving cream, men’s aftershave, pre-shave oil shaving brush"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Sandalwood_Shaving_Kit_Catalogue_Packshot.png?v=1792946625&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Cinematic_black_marble_shaving_kit.png?v=1792946613&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/5-piece-shaving-kit",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [
+        "Save 17%"
+      ],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-ceramic-shaving-set",
+      "name": "Heavy Duty Ceramic Shaving Set",
+      "category": "shaving_kit",
+      "price_usd": 36.0,
+      "description": "A beginner-friendly wet-shaving set featuring a ceramic mug, synthetic shaving brush and 3oz shaving soap.",
+      "includes": [
+        "Ceramic shaving mug",
+        "Synthetic shaving brush",
+        "3oz shaving soap"
+      ],
+      "variants": [
+        "Black",
+        "Ivory"
+      ],
+      "tags": [
+        "shaving kit",
+        "beginner",
+        "starter set",
+        "ceramic mug",
+        "brush",
+        "soap",
+        "wet shaving",
+        "gift"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Ivory_GBS_shaving_trio-2.png?v=1792946580&width=1200",
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/3-piece-mug-brush-and-shaving-soap-set",
+      "special_note": "Demo catalogue price verified on 2026-12-22. Availability is not live-synced.",
+      "handle": "3-piece-mug-brush-and-shaving-soap-set",
+      "product_type": "beginner_shaving_kit",
+      "contains_razor": false,
+      "is_standalone_razor": false,
+      "razor_type": null,
+      "regular_price_usd": 36.0,
+      "on_sale": false,
+      "currency": "USD",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Ivory_GBS_shaving_trio-2.png?v=1792946580&width=600",
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Black_GBS_Shaving_Set_with_Cream_Soap-1.png?v=1792946572&width=600"
+      ],
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "source_type": "curated_product_record_supplied_by_user",
+      "description_quality": "curated_description",
+      "availability": "not_live_synced",
+      "search_terms": [
+        "shaving kit",
+        "beginner",
+        "starter set",
+        "ceramic mug",
+        "brush",
+        "soap",
+        "wet shaving",
+        "gift",
+        "heavy duty ceramic shaving set"
+      ],
+      "source_notes": [
+        "Demo catalogue price verified on 2026-12-22. Availability is not live-synced.",
+        "Also listed in the supplied Gift Set Collection HTML snapshot."
+      ],
+      "variant_count": 2
+    },
+    {
+      "id": "gents-mens-professional-barber-wet-shaving-set-interchange",
+      "handle": "mens-professional-barber-wet-shaving-set-interchange",
+      "name": "Gift Set Men’s Wet Shaving Kit Shavette Razor, Synthetic Shaving Brush, Shaving Soap, Stainless Steel Bowl 20 Blades & Travel Toiletry Bag",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 40.0,
+      "regular_price_usd": 40.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "Gift Set Men’s Wet Shaving Kit Shavette Razor, Synthetic Shaving Brush, Shaving Soap, Stainless Steel Bowl 20 Blades & Travel Toiletry Bag",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "shavette",
+      "tags": [
+        "gift set",
+        "shavette",
+        "barber kit",
+        "wet shaving"
+      ],
+      "search_terms": [
+        "shavette shaving kit",
+        "barber wet shaving kit",
+        "interchangeable blade shaving set",
+        "gift set men’s wet shaving kit shavette razor, synthetic shaving brush, shaving soap, stainless steel bowl 20 blades & travel toiletry bag"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Premium_GBS_shaving_essentials_set-1.png?v=1792948207&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Black_toiletry_bag_with_grooming_essentials.png?v=1792948194&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/mens-professional-barber-wet-shaving-set-interchange",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-gents-men-s-shaving-kit-with-faux-leather-travel-bag-safety-razor-shaving-brush-sandalwood-shaving-cream-pre-after-shave-oils-de-refill-blades-towel-shaving-kit-with-travel-bag-9-pieces",
+      "handle": "gents-men-s-shaving-kit-with-faux-leather-travel-bag-safety-razor-shaving-brush-sandalwood-shaving-cream-pre-after-shave-oils-de-refill-blades-towel-shaving-kit-with-travel-bag-9-pieces",
+      "name": "GENTS Men’s Shaving Kit with Faux Leather Travel Bag Safety Razor, Shaving Brush, Sandalwood Shaving Cream, Pre & After Shave Oils, DE Refill Blades & Towel (Shaving Kit with Travel Bag 9 Pieces)",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 48.0,
+      "regular_price_usd": 48.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "GENTS Men’s Shaving Kit with Faux Leather Travel Bag Safety Razor, Shaving Brush, Sandalwood Shaving Cream, Pre & After Shave Oils, DE Refill Blades & Towel (Shaving Kit with Travel Bag 9 Pieces)",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "safety_razor",
+      "tags": [
+        "gift set",
+        "safety razor",
+        "travel bag",
+        "nine piece kit"
+      ],
+      "search_terms": [
+        "travel shaving kit",
+        "safety razor travel kit",
+        "shaving kit with bag",
+        "gents men’s shaving kit with faux leather travel bag safety razor, shaving brush, sandalwood shaving cream, pre & after shave oils, de refill blades & towel (shaving kit with travel bag 9 pieces)"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/GENTS_grooming_kit_catalogue_display-1.png?v=1792947870&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Barbershop_grooming_kit_on_marble_counter.png?v=1792947848&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/gents-men-s-shaving-kit-with-faux-leather-travel-bag-safety-razor-shaving-brush-sandalwood-shaving-cream-pre-after-shave-oils-de-refill-blades-towel-shaving-kit-with-travel-bag-9-pieces",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-gift-set-gents-timber-lather-shaving-gift-set-for-men-wooden-brush-shave-bowl-with-lid-razor-brush-stand-cedar-pine-shea-soap",
+      "handle": "gift-set-gents-timber-lather-shaving-gift-set-for-men-wooden-brush-shave-bowl-with-lid-razor-brush-stand-cedar-pine-shea-soap",
+      "name": "Gift Set Timber & Lather Shaving Gift Set for Men Wooden Brush, Shave Bowl with Lid, Razor & Brush Stand Cedar Pine Shea Soap",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 48.0,
+      "regular_price_usd": 48.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "Gift Set Timber & Lather Shaving Gift Set for Men Wooden Brush, Shave Bowl with Lid, Razor & Brush Stand Cedar Pine Shea Soap",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "unspecified",
+      "tags": [
+        "gift set",
+        "wooden brush",
+        "shaving bowl",
+        "shaving soap"
+      ],
+      "search_terms": [
+        "timber and lather",
+        "wooden shaving gift set",
+        "shaving gift",
+        "razor gift set",
+        "gift set timber & lather shaving gift set for men wooden brush, shave bowl with lid, razor & brush stand cedar pine shea soap"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Premium_wooden_bath_care_set-1.png?v=1792947575&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Grooming_gift_box_in_walnut_lounge.png?v=1792947572&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/gift-set-gents-timber-lather-shaving-gift-set-for-men-wooden-brush-shave-bowl-with-lid-razor-brush-stand-cedar-pine-shea-soap",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-g-b-s-8-piece-deluxe-wood-shaving-straight-razor-set-shave-ready",
+      "handle": "g-b-s-8-piece-deluxe-wood-shaving-straight-razor-set-shave-ready",
+      "name": "GENTS 8 Piece Deluxe Wood shaving Straight Razor Set Shave Ready",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 58.0,
+      "regular_price_usd": 65.0,
+      "on_sale": true,
+      "currency": "USD",
+      "description": "GENTS 8 Piece Deluxe Wood shaving Straight Razor Set Shave Ready",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "straight_razor",
+      "tags": [
+        "gift set",
+        "deluxe",
+        "wooden shaving kit",
+        "straight razor"
+      ],
+      "search_terms": [
+        "8 piece shaving kit",
+        "deluxe straight razor set",
+        "wooden straight razor kit",
+        "gents 8 piece deluxe wood shaving straight razor set shave ready"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Premium_razor_in_black_presentation_packaging-9.png?v=1792947435&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Open_Straight_Razor_on_Marble_Kit.png?v=1792947425&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/g-b-s-8-piece-deluxe-wood-shaving-straight-razor-set-shave-ready",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [
+        "Save 11%"
+      ],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-complete-wooden-shaving-kit",
+      "name": "Complete Men's Wooden Shaving Kit",
+      "category": "shaving_kit",
+      "price_usd": 68.0,
+      "description": "Complete wooden shaving kit with a 6/8-inch straight razor, shaving brush, soap, bowl and stand, based on the supplied GENTS product description.",
+      "includes": [
+        "6/8-inch straight razor",
+        "Shaving brush",
+        "Shaving soap",
+        "Shaving bowl",
+        "Razor and brush stand"
+      ],
+      "variants": [],
+      "tags": [
+        "razor",
+        "straight razor kit",
+        "complete shaving kit",
+        "wooden shaving kit",
+        "gift",
+        "premium wet shaving"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/GBS_wooden_shaving_kit_ensemble-2.png?v=1792948282&width=1200",
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/complete-mens-wood-shaving-set-straight-razor",
+      "special_note": "Verify the official product page for current variants and availability. This demo catalogue does not sync live inventory.",
+      "handle": "complete-mens-wood-shaving-set-straight-razor",
+      "product_type": "complete_straight_razor_kit",
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "straight_razor",
+      "regular_price_usd": 68.0,
+      "on_sale": false,
+      "currency": "USD",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/GBS_wooden_shaving_kit_ensemble-2.png?v=1792948282&width=600",
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Classic_shaving_kit_on_black_marble.png?v=1792948268&width=600"
+      ],
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "source_type": "curated_product_record_supplied_by_user",
+      "description_quality": "curated_description",
+      "availability": "not_live_synced",
+      "search_terms": [
+        "razor",
+        "straight razor kit",
+        "complete shaving kit",
+        "wooden shaving kit",
+        "gift",
+        "premium wet shaving",
+        "complete men's wooden shaving kit"
+      ],
+      "source_notes": [
+        "Verify the official product page for current variants and availability. This demo catalogue does not sync live inventory.",
+        "Also listed in the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-g-b-s-complete-professional-wet-shave-kit-shaving-set-shave-box-includes-5-8-inch-carbon-steel-straight-razor-with-wooden-handle-synthetic-hair-shave-brush-wood-shave-soap-bowl",
+      "handle": "g-b-s-complete-professional-wet-shave-kit-shaving-set-shave-box-includes-5-8-inch-carbon-steel-straight-razor-with-wooden-handle-synthetic-hair-shave-brush-wood-shave-soap-bowl",
+      "name": "GENTS Complete Professional Wet Shave Kit Shaving Set- Shave Box Includes 5/8\" Inch Carbon Steel Straight Razor with Wooden Handle, Synthetic Hair Shave Brush Wood Shave Soap Bowl",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 68.0,
+      "regular_price_usd": 68.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "GENTS Complete Professional Wet Shave Kit Shaving Set- Shave Box Includes 5/8\" Inch Carbon Steel Straight Razor with Wooden Handle, Synthetic Hair Shave Brush Wood Shave Soap Bowl",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "straight_razor",
+      "tags": [
+        "gift set",
+        "professional wet shave",
+        "carbon steel",
+        "straight razor"
+      ],
+      "search_terms": [
+        "professional wet shave kit",
+        "straight razor shaving kit",
+        "wooden handle razor set",
+        "gents complete professional wet shave kit shaving set- shave box includes 5/8\" inch carbon steel straight razor with wooden handle, synthetic hair shave brush wood shave soap bowl"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/comlete_set.avif?v=1795016393&width=600",
+      "gallery_images": [],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/g-b-s-complete-professional-wet-shave-kit-shaving-set-shave-box-includes-5-8-inch-carbon-steel-straight-razor-with-wooden-handle-synthetic-hair-shave-brush-wood-shave-soap-bowl",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-black-luxury-shaving-kit-wood-straight-razor",
+      "handle": "black-luxury-shaving-kit-wood-straight-razor",
+      "name": "Gift Set Black Luxury Shaving Kit Wood Straight Razor, Mug, Natural Soap, Brush, Alum block, Strop and Paste Grooming Kit Gift Set Black",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 68.0,
+      "regular_price_usd": 68.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "Gift Set Black Luxury Shaving Kit Wood Straight Razor, Mug, Natural Soap, Brush, Alum block, Strop and Paste Grooming Kit Gift Set Black",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "straight_razor",
+      "tags": [
+        "gift set",
+        "luxury",
+        "wooden straight razor",
+        "alum block",
+        "strop"
+      ],
+      "search_terms": [
+        "black luxury shaving kit",
+        "wood straight razor kit",
+        "luxury shaving gift",
+        "gift set black luxury shaving kit wood straight razor, mug, natural soap, brush, alum block, strop and paste grooming kit gift set black"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Complete_classic_shaving_kit_with_giftbox-1.png?v=1792946803&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Black_GBS_shaving_mug_packshot-3.png?v=1792946794&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/black-luxury-shaving-kit-wood-straight-razor",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-gift-set-men-s-complete-shaving-and-grooming-gift-set-premium-fusion-compatible-razor-shaving-brush-shave-soap-bowl-pre-shave-oil-aftershave-balm-towel-travel-bag-amp-watch-luxury-gift-set-for-men",
+      "handle": "gift-set-men-s-complete-shaving-and-grooming-gift-set-premium-fusion-compatible-razor-shaving-brush-shave-soap-bowl-pre-shave-oil-aftershave-balm-towel-travel-bag-amp-watch-luxury-gift-set-for-men",
+      "name": "Gift Set Men’s Complete Shaving and Grooming Gift Set Premium Fusion Compatible Razor, Shaving Brush, Shave Soap Bowl, Pre-Shave Oil, Aftershave Balm, Towel Travel Bag & Watch | Luxury Gift Set for Men",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 78.0,
+      "regular_price_usd": 78.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "Gift Set Men’s Complete Shaving and Grooming Gift Set Premium Fusion Compatible Razor, Shaving Brush, Shave Soap Bowl, Pre-Shave Oil, Aftershave Balm, Towel Travel Bag & Watch | Luxury Gift Set for Men",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "cartridge_razor",
+      "tags": [
+        "gift set",
+        "luxury",
+        "fusion compatible razor",
+        "travel bag"
+      ],
+      "search_terms": [
+        "fusion compatible razor kit",
+        "complete grooming gift set",
+        "luxury shaving kit",
+        "gift set men’s complete shaving and grooming gift set premium fusion compatible razor, shaving brush, shave soap bowl, pre-shave oil, aftershave balm, towel travel bag & watch | luxury gift set for men"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Premium_menOCOs_grooming_set_packshot-1.png?v=1792948179&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Premium_chrome_cartridge_razor_packshot-11.png?v=1792948175&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/gift-set-men-s-complete-shaving-and-grooming-gift-set-premium-fusion-compatible-razor-shaving-brush-shave-soap-bowl-pre-shave-oil-aftershave-balm-towel-travel-bag-amp-watch-luxury-gift-set-for-men",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-gift-set-gents-complete-wet-shaving-kit-for-men-double-edge-safety-razor-shaving-brush-stand-shaving-soap-mug-pre-shave-oil-after-shave-balm-razor-blades-travel-case-grooming-bag",
+      "handle": "gift-set-gents-complete-wet-shaving-kit-for-men-double-edge-safety-razor-shaving-brush-stand-shaving-soap-mug-pre-shave-oil-after-shave-balm-razor-blades-travel-case-grooming-bag",
+      "name": "Gift Set Complete Wet Shaving Kit for Men Double Edge Safety Razor, Shaving Brush, Stand, Shaving Soap & Mug, Pre-Shave Oil, After-Shave Balm, Razor Blades Travel Case & Grooming Bag",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 84.0,
+      "regular_price_usd": 84.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "Gift Set Complete Wet Shaving Kit for Men Double Edge Safety Razor, Shaving Brush, Stand, Shaving Soap & Mug, Pre-Shave Oil, After-Shave Balm, Razor Blades Travel Case & Grooming Bag",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "safety_razor",
+      "tags": [
+        "gift set",
+        "complete wet shaving",
+        "safety razor",
+        "travel case"
+      ],
+      "search_terms": [
+        "complete wet shaving kit",
+        "double edge safety razor kit",
+        "complete grooming bag set",
+        "gift set complete wet shaving kit for men double edge safety razor, shaving brush, stand, shaving soap & mug, pre-shave oil, after-shave balm, razor blades travel case & grooming bag"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/gents-complete-wet-shaving-kit-main.png?v=1796061958&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/gents-wet-shaving-kit-shaving-brush.png?v=1796062058&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/gift-set-gents-complete-wet-shaving-kit-for-men-double-edge-safety-razor-shaving-brush-stand-shaving-soap-mug-pre-shave-oil-after-shave-balm-razor-blades-travel-case-grooming-bag",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-gift-set-luxury-men-s-shaving-amp-grooming-gift-set-double-edge-safety-razor-shaving-brush-amp-stand-sandalwood-shave-soap-aftershave-balm-cologne-watch-blades-amp-travel-case-gents",
+      "handle": "gift-set-luxury-men-s-shaving-amp-grooming-gift-set-double-edge-safety-razor-shaving-brush-amp-stand-sandalwood-shave-soap-aftershave-balm-cologne-watch-blades-amp-travel-case-gents",
+      "name": "Gift Set Luxury Men’s Shaving & Grooming Gift Set Double Edge Safety Razor, Shaving Brush & Stand, Sandalwood Shave Soap, Aftershave Balm, Cologne, Watch Blades & Travel Case",
+      "category": "shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 98.0,
+      "regular_price_usd": 98.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "Gift Set Luxury Men’s Shaving & Grooming Gift Set Double Edge Safety Razor, Shaving Brush & Stand, Sandalwood Shave Soap, Aftershave Balm, Cologne, Watch Blades & Travel Case",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": true,
+      "is_standalone_razor": false,
+      "razor_type": "safety_razor",
+      "tags": [
+        "gift set",
+        "luxury",
+        "safety razor",
+        "travel case"
+      ],
+      "search_terms": [
+        "luxury shaving gift set",
+        "double edge razor gift set",
+        "premium grooming gift",
+        "gift set luxury men’s shaving & grooming gift set double edge safety razor, shaving brush & stand, sandalwood shave soap, aftershave balm, cologne, watch blades & travel case"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Classic_grooming_kit_packshot-2.png?v=1792948010&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Gray_Mesh_Toiletry_Bag_Packshot-1.png?v=1792948029&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/gift-set-luxury-men-s-shaving-amp-grooming-gift-set-double-edge-safety-razor-shaving-brush-amp-stand-sandalwood-shave-soap-aftershave-balm-cologne-watch-blades-amp-travel-case-gents",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-gents-faux-leather-men-s-toiletry-bag-travel-dopp-kit-with-zippered-compartments-carry-handle-water-resistant-lining-shaving-grooming-organizer-for-men",
+      "handle": "gents-faux-leather-men-s-toiletry-bag-travel-dopp-kit-with-zippered-compartments-carry-handle-water-resistant-lining-shaving-grooming-organizer-for-men",
+      "name": "GENTS Faux Leather Men’s Toiletry Bag – Travel Dopp Kit with Zippered Compartments, Carry Handle Water-Resistant Lining Shaving & Grooming Organizer for Men",
+      "category": "travel_accessory",
+      "product_type": "toiletry_bag",
+      "price_usd": 28.0,
+      "regular_price_usd": 28.0,
+      "on_sale": false,
+      "currency": "USD",
+      "description": "GENTS Faux Leather Men’s Toiletry Bag – Travel Dopp Kit with Zippered Compartments, Carry Handle Water-Resistant Lining Shaving & Grooming Organizer for Men",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": false,
+      "is_standalone_razor": false,
+      "razor_type": null,
+      "tags": [
+        "travel",
+        "toiletry bag",
+        "dopp kit",
+        "accessory"
+      ],
+      "search_terms": [
+        "faux leather toiletry bag",
+        "travel dopp kit",
+        "grooming travel bag",
+        "gents faux leather men’s toiletry bag – travel dopp kit with zippered compartments, carry handle water-resistant lining shaving & grooming organizer for men"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Closed_brown_faux-leather_travel_bag-1.png?v=1792947776&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Open_brown_travel_grooming_kit-2.png?v=1792947783&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/gents-faux-leather-men-s-toiletry-bag-travel-dopp-kit-with-zippered-compartments-carry-handle-water-resistant-lining-shaving-grooming-organizer-for-men",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    },
+    {
+      "id": "gents-g-b-s-3-step-shaving-kit-synthetic-brush-4-oz-sandalwood-shaving-cream-2-oz-aftershave-balm-travel-cannister",
+      "handle": "g-b-s-3-step-shaving-kit-synthetic-brush-4-oz-sandalwood-shaving-cream-2-oz-aftershave-balm-travel-cannister",
+      "name": "GENTS TRAVEL SHAVING KIT SYNTHETIC BRUSH 4 oz SANDALWOOD SHAVING CREAM + 2 oz AFTERSHAVE BALM + TRAVEL CANNISTER",
+      "category": "travel_shaving_kit",
+      "product_type": "shaving_kit",
+      "price_usd": 30.0,
+      "regular_price_usd": 40.0,
+      "on_sale": true,
+      "currency": "USD",
+      "description": "GENTS TRAVEL SHAVING KIT SYNTHETIC BRUSH 4 oz SANDALWOOD SHAVING CREAM + 2 oz AFTERSHAVE BALM + TRAVEL CANNISTER",
+      "description_quality": "collection_listing_title_only",
+      "includes": [],
+      "variants": [],
+      "variant_count": null,
+      "contains_razor": false,
+      "is_standalone_razor": false,
+      "razor_type": null,
+      "tags": [
+        "gift set",
+        "travel",
+        "sandalwood",
+        "aftershave balm"
+      ],
+      "search_terms": [
+        "travel shaving kit",
+        "sandalwood travel grooming set",
+        "travel shaving cream",
+        "gents travel shaving kit synthetic brush 4 oz sandalwood shaving cream + 2 oz aftershave balm + travel cannister"
+      ],
+      "image_url": "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Premium_five-piece_grooming_travel_set-1.png?v=1792947397&width=600",
+      "gallery_images": [
+        "https://gentsbarbershopspa.myshopify.com/cdn/shop/files/Black_Mesh_Toiletry_Bag_Packshot-2.png?v=1792947384&width=600"
+      ],
+      "product_url": "https://gentsbarbershopspa.myshopify.com/products/g-b-s-3-step-shaving-kit-synthetic-brush-4-oz-sandalwood-shaving-cream-2-oz-aftershave-balm-travel-cannister",
+      "special_note": "Only the collection-card title, price and image were captured in the supplied HTML. Open the official product page for full description, exact contents, variants, current availability and checkout.",
+      "source_type": "user_supplied_shopify_collection_html_snapshot",
+      "source_collections": [
+        "gift-set-collection"
+      ],
+      "collections": [
+        "Gift Set Collection"
+      ],
+      "collection_badges": [
+        "Save 25%"
+      ],
+      "availability": "not_live_synced",
+      "source_notes": [
+        "Data captured from the supplied Gift Set Collection HTML snapshot."
+      ]
+    }
+  ]
+}
